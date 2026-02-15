@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.jagatp.TodayAtAdvance</string>
+    <key>CFBundleName</key>
+    <string>Today at Advance</string>
+    <key>CFBundleDisplayName</key>
+    <string>Today at Advance</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Today at Advance needs access to your calendar to summarize your day.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Today at Advance needs access to your calendar to summarize your day.</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/master.swiftdeps"
+  },
+  "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.dia"
+  }
+}

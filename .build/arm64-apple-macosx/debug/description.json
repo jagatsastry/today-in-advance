@@ -1,0 +1,781 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.xctest/Contents/MacOS/TodayAtAdvancePackageTests",
+      "packagePath" : "/Users/jagatp/workspace/today-at-advance",
+      "productName" : "TodayAtAdvancePackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.TodayAtAdvance-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/sources",
+      "importPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Models/CalendarEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/AnthropicService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/EventKitService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Views/SummaryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "TodayAtAdvance",
+      "moduleOutputPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvance.swiftmodule",
+      "objects" : [
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swift.o",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swift.o",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swift.o",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swift.o",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swift.o",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "TodayAtAdvance_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "today_at_advance"
+      ],
+      "outputFileMapPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvance.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/App/AppDelegate.swift",
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Models/CalendarEvent.swift",
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/AnthropicService.swift",
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/EventKitService.swift",
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Views/SummaryView.swift",
+        "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/main.swift"
+      ],
+      "tempsPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.TodayAtAdvancePackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/sources",
+      "importPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvanceTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TodayAtAdvancePackageTests",
+      "moduleOutputPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvancePackageTests.swiftmodule",
+      "objects" : [
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/include/TodayAtAdvancePackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "today_at_advance"
+      ],
+      "outputFileMapPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvancePackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.TodayAtAdvanceTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/sources",
+      "importPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Tests/TodayAtAdvanceTests/IntegrationTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "TodayAtAdvanceTests",
+      "moduleOutputPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvanceTests.swiftmodule",
+      "objects" : [
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/IntegrationTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "today_at_advance"
+      ],
+      "outputFileMapPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/IntegrationTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules/TodayAtAdvanceTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/jagatp/workspace/today-at-advance/Tests/TodayAtAdvanceTests/IntegrationTests.swift"
+      ],
+      "tempsPath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "TodayAtAdvance" : [
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TodayAtAdvance",
+      "-package-name",
+      "today_at_advance",
+      "-c",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/App/AppDelegate.swift",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Models/CalendarEvent.swift",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/AnthropicService.swift",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/EventKitService.swift",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Views/SummaryView.swift",
+      "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/main.swift",
+      "-I",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "TodayAtAdvance_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "today_at_advance",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "TodayAtAdvancePackageTests" : [
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TodayAtAdvancePackageTests",
+      "-package-name",
+      "today_at_advance",
+      "-c",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift",
+      "-I",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/include/TodayAtAdvancePackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "today_at_advance",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "TodayAtAdvanceTests" : [
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "TodayAtAdvanceTests",
+      "-package-name",
+      "today_at_advance",
+      "-c",
+      "/Users/jagatp/workspace/today-at-advance/Tests/TodayAtAdvanceTests/IntegrationTests.swift",
+      "-I",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "today_at_advance",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "TodayAtAdvance" : [
+
+    ],
+    "TodayAtAdvancePackageTests" : [
+      "TodayAtAdvanceTests",
+      "TodayAtAdvance"
+    ],
+    "TodayAtAdvanceTests" : [
+      "TodayAtAdvance"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance-entitlement.plist"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Models/CalendarEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/AnthropicService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/EventKitService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Views/SummaryView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/sources"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.product/Objects.LinkFileList"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/sources"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/IntegrationTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvancePackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jagatp/workspace/today-at-advance/Tests/TodayAtAdvanceTests/IntegrationTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvanceTests.build/sources"
+    },
+    "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode-26.2.0.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/swift-version--FE76C4972A19952.txt"
+    }
+  }
+}

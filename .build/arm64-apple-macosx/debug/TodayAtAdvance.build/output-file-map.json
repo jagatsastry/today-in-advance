@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/master.swiftdeps"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/App/AppDelegate.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AppDelegate.dia"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Models/CalendarEvent.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/CalendarEvent.dia"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/AnthropicService.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/AnthropicService.dia"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Services/EventKitService.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/EventKitService.dia"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/Views/SummaryView.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/SummaryView.dia"
+  },
+  "/Users/jagatp/workspace/today-at-advance/Sources/TodayAtAdvance/main.swift": {
+    "dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.d",
+    "object": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swift.o",
+    "swiftmodule": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.swiftdeps",
+    "diagnostics": "/Users/jagatp/workspace/today-at-advance/.build/arm64-apple-macosx/debug/TodayAtAdvance.build/main.dia"
+  }
+}
