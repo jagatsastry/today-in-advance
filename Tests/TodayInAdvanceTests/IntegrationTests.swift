@@ -2,7 +2,7 @@ import EventKit
 import Foundation
 import Testing
 
-@testable import TodayAtAdvance
+@testable import TodayInAdvance
 
 @Suite("CalendarEvent Model")
 struct CalendarEventTests {

@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.jagatp.TodayAtAdvance</string>
+    <string>com.jagatp.TodayInAdvance</string>
     <key>CFBundleName</key>
     <string>Today at Advance</string>
     <key>CFBundleDisplayName</key>

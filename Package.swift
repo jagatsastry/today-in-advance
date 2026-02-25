@@ -3,30 +3,30 @@
 import PackageDescription
 
 let package = Package(
-    name: "TodayAtAdvance",
+    name: "TodayInAdvance",
     platforms: [.macOS(.v14)],
     targets: [
         .executableTarget(
-            name: "TodayAtAdvance",
-            path: "Sources/TodayAtAdvance",
-            exclude: ["App/Info.plist", "App/TodayAtAdvance.entitlements"],
+            name: "TodayInAdvance",
+            path: "Sources/TodayInAdvance",
+            exclude: ["App/Info.plist", "App/TodayInAdvance.entitlements"],
             linkerSettings: [
                 .unsafeFlags([
                     "-Xlinker", "-sectcreate",
                     "-Xlinker", "__TEXT",
                     "-Xlinker", "__info_plist",
-                    "-Xlinker", "Sources/TodayAtAdvance/App/Info.plist",
+                    "-Xlinker", "Sources/TodayInAdvance/App/Info.plist",
                     "-Xlinker", "-sectcreate",
                     "-Xlinker", "__TEXT",
                     "-Xlinker", "__entitlements",
-                    "-Xlinker", "Sources/TodayAtAdvance/App/TodayAtAdvance.entitlements",
+                    "-Xlinker", "Sources/TodayInAdvance/App/TodayInAdvance.entitlements",
                 ]),
             ]
         ),
         .testTarget(
-            name: "TodayAtAdvanceTests",
-            dependencies: ["TodayAtAdvance"],
-            path: "Tests/TodayAtAdvanceTests"
+            name: "TodayInAdvanceTests",
+            dependencies: ["TodayInAdvance"],
+            path: "Tests/TodayInAdvanceTests"
         ),
     ]
 )
